@@ -33,6 +33,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Inter local y automatización
+# Linter local
 ruff.toml
-Makefile
